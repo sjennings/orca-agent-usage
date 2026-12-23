@@ -24,14 +24,14 @@ The **dashboard** fills the main pane. Open it with `Cmd+Shift+U` (`Ctrl+Shift+U
 - Tokens, and what they would cost at API prices, over 24 hours, 7 days, 30 days or all time. They are broken down by project, session, model and machine. Click a project to see only that one.
 - A calendar of the year.
 
-<br clear="right">
-
 | Key | Does |
 | --- | --- |
 | `1` `2` `3` `4` | Show 24 hours, 7 days, 30 days or all time |
 | `R` | Refresh |
 | `H` | Replace names with made-up ones, for a screenshot |
 | `Esc` | Close settings, or clear the project filter |
+
+<br clear="right">
 
 ## Install
 
@@ -132,8 +132,8 @@ There is no build step. The tests use a stand-in `model-runway` and `ssh` and a 
 | `plugin/ui/` | Draws the panel and the dashboard |
 | `plugin/src/vendor/agent-usage/` | Unmodified files from the Herdr plugin: the collector, the pace calculations and the prices |
 
-To update the vendored files, copy the new versions over them and change the commit in `plugin/NOTICE`.
+To update the vendored files, copy the new versions over them and change the commit in both `NOTICE` files.
 
 ## License
 
-Apache-2.0. The original Agent Usage is copyright 2026 Stefano Ginella. See [LICENSE](plugin/LICENSE) and [NOTICE](plugin/NOTICE).
+Apache-2.0. The original Agent Usage is copyright 2026 Stefano Ginella. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
