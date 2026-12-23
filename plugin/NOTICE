@@ -1,0 +1,13 @@
+Agent Usage for Orca
+
+This plugin is a port of Agent Usage from Herdr Power Tools
+(https://github.com/stefanoginella/herdr-powertools), licensed under the
+Apache License, Version 2.0:
+
+  Herdr Power Tools
+  Copyright 2026 Stefano Ginella
+
+The files in src/vendor/agent-usage/ are unmodified copies from
+packages/agent-usage/mods/agent-usage/ at commit
+a84ac5f3e1c5a487843bafba32c943fd94149168. Everything else was written for
+Orca. The dashboard's layout, wording and behaviour follow the original's.
